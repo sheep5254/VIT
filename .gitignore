@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code local data
+.vscode/
+
+# Large artifacts
+modelscope_resources/**/pytorch_model.pt
+datasets/*.tgz
+
+# Optional local metadata
+modelscope_resources/**/.mdl
+modelscope_resources/**/.msc
+modelscope_resources/**/.mv
